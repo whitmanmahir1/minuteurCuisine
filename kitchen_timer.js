@@ -1,0 +1,13 @@
+const DURREE_MINUTE = 1000;
+
+function minuteurCuisine(){
+    const DUREE_TOTALE = 8;
+    let minutes = 0;
+
+    console.log("=== CUISSON DES PATES ===");
+    console.log("Debut de la cuisson des pates (8 minutes)");
+
+    
+}
+
+minuteurCuisine();
