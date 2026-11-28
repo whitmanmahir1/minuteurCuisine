@@ -5,6 +5,7 @@ function minuteurCuisine(){
     let minutes = 0;
 
     console.log("=== CUISSON DES PATES ===");
+    console.log("Faites bouillir l'eau avant de commencer");
     console.log("Debut de la cuisson des pates (8 minutes)");
 
     
